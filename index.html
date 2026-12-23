@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>캠핑 놀이터</title>
+<meta name="claude:search" content="캠핑을 주제로 한 미니 게임 세 가지입니다. 손님이 원하는 자리를 골라 주며 캠핑장을 키우는 경영 게임, 캠핑 짐을 돌려 가며 차 트렁크에 모두 싣는 블록 퍼즐, 장작과 바람막이로 모닥불을 아침까지 지키는 게임을 할 수 있습니다. 솔숲색 바탕에 텐트, 트렁크, 모닥불 그림이 있는 화면입니다.">
+<meta name="theme-color" content="#17352f">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="캠핑 놀이터">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Do+Hyeon&family=IBM+Plex+Sans+KR:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<div id="app">
+  <header id="bar">
+    <button id="back" class="hbtn" hidden>멈춤</button>
+    <h1 id="title">캠핑 놀이터</h1>
+    <button id="snd" class="hbtn" aria-pressed="true">소리 켬</button>
+  </header>
+  <main id="stage"></main>
+</div>
+<div id="veil" hidden><div id="panel" role="dialog" aria-modal="true" tabindex="-1"></div></div>
+<script src="rules.js"></script>
+<script src="app.js"></script>
+<script src="trunk-ui.js"></script>
+<script src="fire-ui.js"></script>
+<script src="owner-ui.js"></script>
+<script>App.start();</script>
+</body>
+</html>
